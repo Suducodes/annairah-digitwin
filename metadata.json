@@ -1,0 +1,5 @@
+{
+  "name": "Accident Scene Digital Twin Dashboard",
+  "description": "A centralized command center for viewing real-time accident scene data, 3D digital twins, and AI-driven injury severity assessments. Includes technical documentation for system architecture and deployment.",
+  "requestFramePermissions": []
+}
